@@ -1,0 +1,11 @@
+{
+  "name": "list_bookings",
+  "description": "List your upcoming bookings on Treatwell Greece, or your past ones with past=true. Each booking appears once, with all its services nested inside. Use the order_token from this tool to cancel or reschedule a booking.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "past": {
+      "type": "boolean",
+      "description": "List past bookings instead of upcoming ones. Defaults to false."
+    }
+  }
+}

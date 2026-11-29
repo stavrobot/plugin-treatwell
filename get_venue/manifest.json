@@ -1,0 +1,11 @@
+{
+  "name": "get_venue",
+  "description": "Get a venue's name, address, phone, opening hours and staff from Treatwell Greece. To find a venue ID: open the venue on treatwell.gr, click 'Book', and the page URL contains venueId=. Use the staff employee IDs with get_availability and book.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "venue_id": {
+      "type": "integer",
+      "description": "The venue ID. Open the venue on treatwell.gr, click 'Book', and copy the venueId= number from the page URL."
+    }
+  }
+}

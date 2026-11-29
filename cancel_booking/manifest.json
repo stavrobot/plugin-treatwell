@@ -1,0 +1,11 @@
+{
+  "name": "cancel_booking",
+  "description": "Cancel a booking on Treatwell Greece. The order token acts on the whole booking, including all its services. Confirm with the user before calling, because cancellation cannot be undone. Get the order_token from list_bookings.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "order_token": {
+      "type": "string",
+      "description": "The booking's order token, from list_bookings."
+    }
+  }
+}

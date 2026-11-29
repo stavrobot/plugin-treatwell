@@ -1,0 +1,11 @@
+{
+  "name": "get_menu",
+  "description": "Get a venue's services and their bookable options from Treatwell Greece, with option ID, duration, price and the staff who offer it. Every service has at least one option, and the option ID is what get_availability and book need. To find a venue ID: open the venue on treatwell.gr, click 'Book', and the page URL contains venueId=.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "venue_id": {
+      "type": "integer",
+      "description": "The venue ID. Open the venue on treatwell.gr, click 'Book', and copy the venueId= number from the page URL."
+    }
+  }
+}

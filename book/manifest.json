@@ -1,0 +1,27 @@
+{
+  "name": "book",
+  "description": "Book an appointment on Treatwell Greece, paid at the venue. This creates a real appointment: confirm the venue, service, date, time and staff member with the user before calling. Use get_menu to get the option_id and get_availability to check the time is free first. To find a venue ID: open the venue on treatwell.gr, click 'Book', and the page URL contains venueId=. Only venues that accept payment at the venue can be booked.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "venue_id": {
+      "type": "integer",
+      "description": "The venue ID. Open the venue on treatwell.gr, click 'Book', and copy the venueId= number from the page URL."
+    },
+    "option_id": {
+      "type": "string",
+      "description": "The ID of the service option to book, from get_menu."
+    },
+    "date": {
+      "type": "string",
+      "description": "The appointment date, as YYYY-MM-DD."
+    },
+    "time": {
+      "type": "string",
+      "description": "The appointment start time, as HH:MM in 24-hour time."
+    },
+    "employee_id": {
+      "type": "integer",
+      "description": "Optional staff employee ID from get_venue or get_availability. Omit to let the venue choose who serves the appointment."
+    }
+  }
+}

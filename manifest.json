@@ -1,0 +1,12 @@
+{
+  "name": "treatwell",
+  "description": "A plugin for booking appointments on Treatwell Greece (treatwell.gr).",
+  "summary": "Book and manage appointments on Treatwell Greece",
+  "config": {
+    "cookie": {
+      "type": "secret",
+      "required": true,
+      "description": "The whole Cookie request header copied from a logged-in browser on treatwell.gr."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "reschedule_booking",
+  "description": "Move a booking on Treatwell Greece to a new date and time. The order token acts on the whole booking, including all its services. Find a free time first with get_availability using the order_token, and confirm the new date, time and staff member with the user before calling. Get the order_token from list_bookings. The booking keeps its reference and order token.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "order_token": {
+      "type": "string",
+      "description": "The booking's order token, from list_bookings."
+    },
+    "date": {
+      "type": "string",
+      "description": "The new date, as YYYY-MM-DD."
+    },
+    "time": {
+      "type": "string",
+      "description": "The new start time, as HH:MM in 24-hour time."
+    },
+    "employee_id": {
+      "type": "integer",
+      "description": "Optional staff employee ID for the new appointment. Omit to let the venue choose who serves it."
+    }
+  }
+}

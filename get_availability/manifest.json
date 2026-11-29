@@ -1,0 +1,27 @@
+{
+  "name": "get_availability",
+  "description": "Find free appointment start times on Treatwell Greece, for a new booking or to move an existing one. Use exactly one mode: venue_id plus option_id (from get_menu) for a new booking, or order_token (from list_bookings) to move an existing booking. One call covers start_date to the end of that week; days with no free times are left out, so check first_included_date and last_included_date to see what was covered. Venues only take bookings a few days ahead (about one working week): a later start_date returns an error naming the last bookable date, or an empty day. Optional employee_id keeps only the times when that staff member is free (get IDs from get_venue). When moving a booking, Treatwell does not offer times that overlap the booking's own current slot, so moving it by a small amount with the same person is not possible; cancel_booking and book again instead. To find a venue ID: open the venue on treatwell.gr, click 'Book', and the page URL contains venueId=. Times are in the venue's local time.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "venue_id": {
+      "type": "integer",
+      "description": "The venue ID for a new booking. Open the venue on treatwell.gr, click 'Book', and copy the venueId= number from the page URL. Leave out when using order_token."
+    },
+    "option_id": {
+      "type": "string",
+      "description": "The option ID of the service to book, from get_menu. Required with venue_id, leave out when using order_token."
+    },
+    "order_token": {
+      "type": "string",
+      "description": "The order token of the existing booking to move, from list_bookings. Use this instead of venue_id and option_id."
+    },
+    "start_date": {
+      "type": "string",
+      "description": "The first date to check, as YYYY-MM-DD. The result also covers the rest of that week."
+    },
+    "employee_id": {
+      "type": "integer",
+      "description": "Only return times when this staff member is free, from get_venue. Optional."
+    }
+  }
+}
